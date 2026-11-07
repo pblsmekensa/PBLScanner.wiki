@@ -1,0 +1,23 @@
+# PBL Ticker Scanner
+Daftar perubahan-perubahan yang telah diterapkan:
+
+### 1.0.1
+- awal rilis aplikasi
+
+### 1.0.2
+- perbaikan bug
+
+### 1.0.3
+- penambahan halaman status koneksi internet terputus
+- perbaikan bug
+
+### 1.0.4
+- penambahan halaman status scanner tidak aktif
+
+### 1.0.5
+- redesign UI aplikasi
+- perbaikan bug
+- peningkatan stabilitas dan performa
+
+### 1.0.6
+- rewrite aplikasi dari Flutter ke React Native
