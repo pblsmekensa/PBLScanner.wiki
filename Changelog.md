@@ -27,3 +27,6 @@ Daftar perubahan-perubahan yang telah diterapkan:
    - menambahkan deskripsi pada halaman scanner status
 - **1.0.6-12**
    - menambahkan expo-observer untuk metrik pada production
+
+### 1.0.7
+- penggunaan WebSocket Secure (wss) untuk menerima data secara realtime
