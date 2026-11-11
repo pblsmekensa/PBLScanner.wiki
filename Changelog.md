@@ -21,3 +21,9 @@ Daftar perubahan-perubahan yang telah diterapkan:
 
 ### 1.0.6
 - rewrite aplikasi dari Flutter ke React Native
+- **1.0.6-mini**
+   - menambahkan logo dies natalis dinamis
+- **1.0.6-11**
+   - menambahkan deskripsi pada halaman scanner status
+- **1.0.6-12**
+   - menambahkan expo-observer untuk metrik pada production
