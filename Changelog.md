@@ -31,3 +31,6 @@ Daftar perubahan-perubahan yang telah diterapkan:
 ### 1.0.7
 - penggunaan WebSocket Secure (wss) untuk menerima data secara realtime
 - menambahkan flag secure
+
+### 1.0.8
+- menambahkan metode finalisasi sebelum tiket dapat digunakan
