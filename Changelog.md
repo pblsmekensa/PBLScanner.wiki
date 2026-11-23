@@ -37,3 +37,6 @@ Daftar perubahan-perubahan yang telah diterapkan:
 
 ### 1.0.9
 - menambahkan live stream kamera pemindai ke dashboard
+
+### 1.1.0
+- penggantian metode auth untuk stream
