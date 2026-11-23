@@ -40,3 +40,6 @@ Daftar perubahan-perubahan yang telah diterapkan:
 
 ### 1.1.0
 - penggantian metode auth untuk stream
+
+### 1.1.1
+- fix zoom error
