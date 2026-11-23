@@ -34,3 +34,6 @@ Daftar perubahan-perubahan yang telah diterapkan:
 
 ### 1.0.8
 - menambahkan metode finalisasi sebelum tiket dapat digunakan
+
+### 1.0.9
+- menambahkan live stream kamera pemindai ke dashboard
