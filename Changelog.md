@@ -43,3 +43,6 @@ Daftar perubahan-perubahan yang telah diterapkan:
 
 ### 1.1.1
 - fix zoom error
+
+### 1.0.2
+- tambah fitur blokir perangkat
