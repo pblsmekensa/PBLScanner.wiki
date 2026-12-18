@@ -46,3 +46,8 @@ Daftar perubahan-perubahan yang telah diterapkan:
 
 ### 1.1.2
 - tambah fitur blokir perangkat
+
+### 1.1.3
+- memindahkan util service ke folder tesendiri
+- memperbarui eas-build workflow config
+- memperbarui dependencies
