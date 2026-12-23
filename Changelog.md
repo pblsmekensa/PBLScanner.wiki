@@ -51,3 +51,6 @@ Daftar perubahan-perubahan yang telah diterapkan:
 - memindahkan util service ke folder tesendiri
 - memperbarui eas-build workflow config
 - memperbarui dependencies
+
+### 1.0.4
+- menambahkan metode persetujuan perangkat
