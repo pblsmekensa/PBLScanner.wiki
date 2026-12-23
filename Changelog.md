@@ -52,5 +52,5 @@ Daftar perubahan-perubahan yang telah diterapkan:
 - memperbarui eas-build workflow config
 - memperbarui dependencies
 
-### 1.0.4
+### 1.1.4
 - menambahkan metode persetujuan perangkat
